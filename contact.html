@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header role="banner" class="header">
+  <h1>Contact Us</h1>
+</header>
+
+<main role="main" class="container">
+  <form onsubmit="return validateForm()">
+
+    <label for="name">Name</label>
+    <input type="text" id="name"
+           onfocus="focusField(this)"
+           onblur="blurField(this)">
+    <span id="nameError" class="error"></span>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" oninput="validateEmail()">
+    <span id="emailError" class="error"></span>
+
+    <button type="submit">Send Message</button>
+  </form>
+</main>
+
+<footer role="contentinfo" class="footer">
+  <p>We’d love to hear from you!</p>
+</footer>
+
+</body>
+</html>
